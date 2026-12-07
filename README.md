@@ -368,11 +368,10 @@ My priority would be to improve extraction accuracy without weakening financial 
 
 ## 8. Demo Video
 
-**Demo Video (3–5 minutes):** [ADD YOUR VIDEO LINK]
+**Demo Video (3–5 minutes):** https://drive.google.com/file/d/1CfDWVdYtjIiKzL5_V5MAk9XEiBjjWCB6/view?usp=drivesdk
 
-**GitHub Repository:** [ADD YOUR PUBLIC GITHUB REPOSITORY LINK]
+**GitHub Repository:** https://github.com/jayeshpatil127/InvoiceGuard-AI
 
-**Live Application:** [ADD YOUR DEPLOYED APPLICATION LINK, IF AVAILABLE]
 
 ---
 
